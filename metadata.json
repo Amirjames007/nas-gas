@@ -1,0 +1,7 @@
+{
+  "name": "NAS GAS ",
+  "description": "Enterprise-grade geyser production tracker for NAS GAS with barcode submission, anti-fraud controls, and automated wage management.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
